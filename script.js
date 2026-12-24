@@ -27,7 +27,7 @@ document.getElementById("contactForm").addEventListener("submit", (event) => {
   const message = document.getElementById("message").value.trim();
 
   // Replace this with a parent-managed business email before publishing.
-  const businessEmail = "bhavayrocky@gmail.com";
+  const businessEmail = "reshutomar12@gmail.com";
 
   if (!name || !message) return;
 

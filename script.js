@@ -27,7 +27,7 @@ document.getElementById("contactForm").addEventListener("submit", (event) => {
   const message = document.getElementById("message").value.trim();
 
   // Replace this with a parent-managed business email before publishing.
-  const businessEmail = "reshutomar12@gmail.com";
+  const businessEmail = "YOUR-PARENT-MANAGED-EMAIL@example.com";
 
   if (!name || !message) return;
 
@@ -37,7 +37,7 @@ document.getElementById("contactForm").addEventListener("submit", (event) => {
     return;
   }
 
-  const subject = encodeURIComponent("NEXORA website enquiry — " + project);
+  const subject = encodeURIComponent("ZENVORA website enquiry — " + project);
   const body = encodeURIComponent(
     "Name: " + name + "\nProject: " + project + "\n\nDetails:\n" + message
   );
